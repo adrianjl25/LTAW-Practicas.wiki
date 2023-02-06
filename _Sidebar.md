@@ -1,4 +1,4 @@
-* https://github.com/adrianjl25/LTAW-Practicas
+* [Página principal](https://github.com/adrianjl25/LTAW-Practicas)
 
 ## Documentación
 
