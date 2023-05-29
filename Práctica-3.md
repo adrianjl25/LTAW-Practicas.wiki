@@ -26,3 +26,22 @@ Declaramos el puerto donde escucha dicho servidor, en este caso, el puerto 9000.
 Obtenemos los elementos de la interfaz y declaramos las variables necesarias. El usuario puede introducir su nick y mandar mensajes bajo ese nombre.
 ## Front-End.
 Está formado por los archivos "Chat.css" y "Chat.html".
+## Manual de usuario
+1. Descargar la carpeta P3 de mi repositorio.
+2. Instalar los siguientes paquetes desde un terminal: 
+* * websocket
+* * express
+* * socket.io
+* * colors
+3. Ejecutar el comando node index.js para inicial la aplicación chat.
+4. Abrir el navegador y buscar la dirección "localhost:9000"
+5. Listo. Ya puedes disfrutar de mi chat.
+## Mejoras.
+* He añadido css a la página.
+* El usuario puede poner su nick para poder mandar mensajes bajo ese nombre.
+* Se avisa cuando entra y sale un usuario de la página.
+
+## Autor
+[Adrián Jiménez Lozano](https://github.com/adrianjl25)
+## Licencia
+![](https://github.com/adrianjl25/LTAW-Practicas/raw/main/P0/Wiki/CC_BY-SA_icon.svg.png)
