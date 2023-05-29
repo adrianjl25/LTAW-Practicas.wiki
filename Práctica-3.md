@@ -3,6 +3,7 @@
 * [Back-End](#Back-End)
 * [Front-End](#Front-End)
 * [Manual de usuario](#Manualdeusuario)
+* [Mejoras](#Mejoras)
 * [Autor](#Autor)
 * [Licencia](#Licencia)
 ## Especificaciones
