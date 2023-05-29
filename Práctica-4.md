@@ -1,5 +1,5 @@
 # Índice.
-* [Especificaciones técnicas](#Especificaciones técnicas)
+* [Especificaciones técnicas](#Especificacionestécnicas)
 * [Manual de usuario](#Manualdeusuario)
 * [Mejoras](#Mejoras)
 * [Autor](#Autor)
